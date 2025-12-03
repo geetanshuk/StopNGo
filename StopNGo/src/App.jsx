@@ -5,12 +5,18 @@ import './App.css'
 import {Link} from "react-router-dom";
 import sign from "./assets/sign.png";
 import Navbar from "./Navbar";
+import Front from "./Front";
+import Wraps from "./Wraps";
+import Orders from "./Orders";
 
 
 function App() {
   return (
     <div>
       <Navbar />
+      <Front />
+      <Orders />
+      <Wraps />
     </div>
   )
   

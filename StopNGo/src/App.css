@@ -40,50 +40,142 @@
 
 /* Navbar container */
 .container {
-  background-color: black; /* Blue background */
+  background-color: #1a1a1a; /* Dark charcoal */
   width: 100%;
   height: 80px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* subtle shadow */
+  position: fixed;
+  top: 0;
+  z-index: 1000;
 }
 
 /* Navbar flex container */
 .nav {
   display: flex;
-  align-items: center;          /* Vertical centering */
-  justify-content: flex-start;  /* Start from left */
-  padding: 0 20px;
-  position: relative;           /* Needed for absolute centering of buttons */
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 40px;
   height: 100%;
+  position: relative;
 }
 
 /* Logo styling */
 .sign {
-  width: 80px;
-  height: 50px;
+  width: 100px;
+  height: 60px;
   object-fit: cover;
-  object-position: center;
+  border-radius: 8px; /* subtle rounded corners */
 }
 
 /* Button group in the center */
 .links {
   display: flex;
-  gap: 15px;                  /* Space between buttons */
+  gap: 20px;
   position: absolute;
-  left: 50%;                  /* Start in middle */
-  transform: translateX(-50%); /* Center group */
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 /* Individual buttons */
 .nav_buttons {
-  padding: 10px 20px;
+  padding: 12px 24px;
   font-size: 16px;
+  font-weight: 500;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
-  background-color: rgb(187, 132, 132);
+  background-color: #ff6f61; /* modern coral */
   color: white;
-  transition: background-color 0.2s ease;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
 }
 
 .nav_buttons:hover {
-  background-color: rgb(150, 100, 100);
+  background-color: #ff857b;
+  transform: translateY(-2px); /* subtle lift on hover */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Front Cover */
+.front_cover {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 50vh;
+  margin-top: 150px;
+  gap: 40px;
+  padding: 40px;
+  align-items: center;
+  background: linear-gradient(135deg, #c0916e, #D99058); /* warm brown-orange gradient */
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+/* Gradient background animation */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Left section - image with hover effect */
+.section_left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.main {
+  max-width: 45%;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.main:hover {
+  transform: scale(1.05) rotate(-1deg);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+/* Right section - text */
+.section_right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  color: #fff; /* white text stands out over warm background */
+  padding: 20px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+/* Gradient title */
+.front_title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #FF7043, #BF360C); /* burnt orange/red gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Paragraph text */
+.front_text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+  .front_cover {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 20px;
+  }
+  .section_right {
+    align-items: center;
+  }
+  .cta_button {
+    align-self: center;
+  }
 }
