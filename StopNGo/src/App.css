@@ -100,21 +100,15 @@
 .front_cover {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  height: 50vh;
-  margin-top: 150px;
+  height: 65vh;
+  margin-top: 100px;
   gap: 40px;
   padding: 40px;
   align-items: center;
-  background: linear-gradient(135deg, #c0916e, #D99058); /* warm brown-orange gradient */
+  background: linear-gradient(135deg, #f60606, #323188);
   background-size: 400% 400%;
   animation: gradientShift 15s ease infinite;
-}
-
-/* Gradient background animation */
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  background-position: 40% 50%
 }
 
 /* Left section - image with hover effect */

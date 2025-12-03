@@ -8,7 +8,7 @@ function Wraps() {
 
   return (
     <div className="front_cover">
-      <div class="section_right">
+      <div className="section_right">
         <h2>Stop N Go</h2>
         <p>Welcome to Stop N Go Gas Station, your go-to stop for fuel and fresh, hot food on the go! Whether you’re craving piping hot pizza, tasty wraps, or other quick bites, we’ve got you covered. Stop by, grab something delicious, and keep rolling—fast, fresh, and ready whenever you are!</p>
       </div>

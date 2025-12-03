@@ -7,7 +7,8 @@ import sign from "./assets/sign.png";
 import Navbar from "./Navbar";
 import Front from "./Front";
 import Wraps from "./Wraps";
-import Orders from "./Orders";
+import Menu from "./Menu";
+import SimpleFooter from "./SimpleFooter";
 
 
 function App() {
@@ -15,8 +16,9 @@ function App() {
     <div>
       <Navbar />
       <Front />
-      <Orders />
+      <Menu />
       <Wraps />
+      <SimpleFooter />
     </div>
   )
   
