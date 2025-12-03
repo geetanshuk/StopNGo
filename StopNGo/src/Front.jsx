@@ -1,5 +1,5 @@
 import './App.css';
-import main from "./assets/main.png";
+import main from "./assets/main.jpg";
 
 function Front() {
   return (

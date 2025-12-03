@@ -1,5 +1,4 @@
 import './App.css';
-import main from "./assets/main.png";
 import coffeeImg from './assets/coffee.jpg';
 import beveragesImg from './assets/beverages.jpg';
 import candyImg from './assets/candy.jpg';
