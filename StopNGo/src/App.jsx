@@ -9,6 +9,7 @@ import Front from "./Front";
 import Wraps from "./Wraps";
 import Menu from "./Menu";
 import SimpleFooter from "./SimpleFooter";
+import GoogleMap from "./GoogleMap";
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
       <Front />
       <Menu />
       <Wraps />
+      <GoogleMap />
       <SimpleFooter />
     </div>
   )
